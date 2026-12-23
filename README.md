@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.svg" alt="Hussam Odeh, Data Analyst in Abu Dhabi" width="100%" />
+<img src="./assets/banner.svg?v=2" alt="Hussam Odeh, Data Analyst in Abu Dhabi" width="100%" />
 
 <p>
   <a href="https://www.linkedin.com/in/hussam-odeh/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
@@ -15,11 +15,11 @@
 
 I'm a **Data Analyst at Abu Dhabi Municipality**, using **SQL Server, SQL, Excel and Python** to model, validate and report on municipal service data. I came to data from platform support and full-stack development, so I can both analyze the data and build the tool that processes it.
 
-<img src="./assets/highlights.svg" alt="2 dashboards, 107-column data contract, 2.5 years of platform support, ranked 1st in cohort" width="100%" />
+<img src="./assets/highlights.svg?v=2" alt="2 dashboards, 107-column data contract, 2.5 years of platform support, ranked 1st in cohort" width="100%" />
 
 ## 🔄 How I Work With Data
 
-<img src="./assets/pipeline.svg" alt="Collect Excel and CRM exports, validate, model into SQL Server, reconcile changes, report with dashboards" width="100%" />
+<img src="./assets/pipeline.svg?v=2" alt="Collect Excel and CRM exports, validate, model into SQL Server, reconcile changes, report with dashboards" width="100%" />
 
 ## 🚀 Featured Data Projects
 
