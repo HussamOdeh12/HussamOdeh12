@@ -13,7 +13,7 @@
 
 ## 👋 About Me
 
-I'm a **Data Analyst at Abu Dhabi Municipality**, using **SQL Server, SQL, Excel and Python** to model, validate and report on municipal service data. I came to data from platform support and full-stack development, so I can both analyse the data and build the tool that processes it.
+I'm a **Data Analyst at Abu Dhabi Municipality**, using **SQL Server, SQL, Excel and Python** to model, validate and report on municipal service data. I came to data from platform support and full-stack development, so I can both analyze the data and build the tool that processes it.
 
 <img src="./assets/highlights.svg" alt="2 dashboards, 107-column data contract, 2.5 years of platform support, ranked 1st in cohort" width="100%" />
 
@@ -92,7 +92,7 @@ I'm a **Data Analyst at Abu Dhabi Municipality**, using **SQL Server, SQL, Excel
 
 **📊 Data Analyst** · Abu Dhabi Municipality · `Jun 2026 – Present`
 
-- Built two dashboards and multiple Excel and HTML reports on CRM case and contact centre performance
+- Built two dashboards and multiple Excel and HTML reports on CRM case and contact center performance
 - Process reports and operational records every week, including TAMM CRM extracts
 - Query, clean and validate datasets with SSMS, SQL and Excel before reporting
 - Model municipal case data for SQL Server imports and reporting
