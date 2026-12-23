@@ -19,13 +19,7 @@ I'm a **Data Analyst at Abu Dhabi Municipality**, using **SQL Server, SQL, Excel
 
 ## 🔄 How I Work With Data
 
-```mermaid
-flowchart LR
-    A["📥 Excel and CRM exports"] --> B["🧹 Clean and validate"]
-    B --> C["🧩 Model and load<br/>into SQL Server"]
-    C --> D["🔍 Reconcile and<br/>detect changes"]
-    D --> E["📊 Dashboards<br/>and reports"]
-```
+<img src="./assets/pipeline.svg" alt="Collect Excel and CRM exports, validate, model into SQL Server, reconcile changes, report with dashboards" width="100%" />
 
 ## 🚀 Featured Data Projects
 
